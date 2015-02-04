@@ -1,0 +1,1 @@
+# Welcome to NewMax requirements and knowledge base for candidates

@@ -10,6 +10,8 @@ Requirements
 - Uses IDE like PhpStorm
 - etc
 
+[Assesment tests](https://github.com/newmaxuz/requirements/tree/master/tests/php/junior)
+
 ### Developer
 - PHP experience over 1 year
 - Can write SQL queries with joins and embedded selects

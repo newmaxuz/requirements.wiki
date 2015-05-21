@@ -10,4 +10,4 @@ Technician
 - Arduino/Microcontroller engineer
 
 
-Position requirements ( each position should have own requirements and test )1
+Position requirements ( each position should have own requirements and test )
